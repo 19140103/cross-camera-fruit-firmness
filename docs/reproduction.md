@@ -1,4 +1,6 @@
-# 运行与统计说明
+# 早期校准方法对照实验的运行与统计说明
+
+本文档对应 [2026 年 11 月校准实验](https://github.com/19140103/cross-camera-fruit-firmness/tree/figures-2026-11-24)。光谱输入设置实验见[复现方法](input_settings.md)。
 
 ## 1. 运行任务
 

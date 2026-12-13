@@ -1,4 +1,6 @@
-# 验证记录
+# 早期校准方法对照实验的验证记录
+
+下列清单和校验值对应 [2026 年 11 月校准实验](https://github.com/19140103/cross-camera-fruit-firmness/tree/figures-2026-11-24)。光谱输入设置实验见[复现方法](input_settings.md)。
 
 验证环境：Python 3.11.8，依赖版本见仓库根目录的 requirements 文件。
 

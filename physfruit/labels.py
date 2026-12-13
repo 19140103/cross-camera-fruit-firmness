@@ -41,8 +41,8 @@ import pandas as pd
 
 # ---------------------------------------------------------------- 路径配置
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-REPO_ROOT = str(PROJECT_ROOT / "deephs_fruit")
-DATA_ROOT = str(PROJECT_ROOT / "DeepHS-Fruit" / "data")
+REPO_ROOT = os.environ.get("DEEPHS_CODE", str(PROJECT_ROOT / "deephs_fruit"))
+DATA_ROOT = os.environ.get("DEEPHS_DATA", str(PROJECT_ROOT / "DeepHS-Fruit" / "data"))
 ANN_DIR = os.path.join(DATA_ROOT, "annotations")
 CUBE_ROOT = DATA_ROOT
 

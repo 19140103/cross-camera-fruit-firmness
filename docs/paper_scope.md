@@ -1,4 +1,6 @@
-# 代码与结果索引
+# 早期校准方法对照实验索引
+
+本文档对应 [2026 年 11 月校准实验](https://github.com/19140103/cross-camera-fruit-firmness/tree/figures-2026-11-24)。光谱输入设置实验见[复现方法](input_settings.md)。
 
 代码按用途分为论文实验、数据准备、验证测试和扩展分析。下表列出各模块的作用及依赖关系。
 
@@ -56,4 +58,4 @@ spectral_views.py               transfer_reliability_diagnostic.py
 
 `frozen_results_manifest.csv` 记录各文件的 SHA-256。新实验结果可输出到 `runs/` 下的独立目录，便于与固定版本结果比较。
 
-3 个绘图脚本位于 `JFE_submission/figures/`，结果核验入口为 `tools/check_frozen_results.py`。具体命令见仓库首页。
+3 个绘图脚本位于 `JFE_submission/figures/`，结果核验入口为 `tools/check_frozen_results.py`。具体命令见[归档版本](https://github.com/19140103/cross-camera-fruit-firmness/tree/figures-2026-11-24)。

@@ -1,4 +1,4 @@
-# Audited local environment: Python 3.11.8; see README for validation scope.
+# Python 3.11.8
 numpy==1.26.4
 pandas==3.0.5
 scipy==1.17.1
